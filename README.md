@@ -4,9 +4,10 @@ java -version
 ```
 Output example:
 ```
-java version "17.0.2" 2022-01-18 LTS
-Java(TM) SE Runtime Environment
-Java HotSpot(TM) 64-Bit Server VM
+(base) ~ % java -version                                  
+openjdk version "21.0.9" 2025-10-21
+OpenJDK Runtime Environment Homebrew (build 21.0.9)
+OpenJDK 64-Bit Server VM Homebrew (build 21.0.9, mixed mode, sharing)
 ```
 
 ### 2. Check the Java compiler version
